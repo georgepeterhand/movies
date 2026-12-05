@@ -24,11 +24,11 @@ https://odysee.com/Union-documentary:9
 
 ## Чек-лист для отметки просмотренных фильмов
 
-- [ ] **Извините, мы вас не застали** (*Sorry We Missed You*, 2019) — IMDb 7.6
+- [x] **Извините, мы вас не застали** (*Sorry We Missed You*, 2019) — IMDb 7.6
 - [ ] **Кит** (*The Whale*, 2022) — IMDb 7.6
 - [ ] **Проект «Флорида»** (*The Florida Project*, 2017) — IMDb 7.6
 - [ ] **Анора** (*Anora*, 2024) — IMDb 7.5
-- [ ] **Американская фабрика** (*American Factory*, 2019) — IMDb 7.4
+- [x] **Американская фабрика** (*American Factory*, 2019) — IMDb 7.4
 - [ ] **Земля кочевников** (*Nomadland*, 2020) — IMDb 7.3
 - [ ] **Профсоюз** (*Union*, 2024) — IMDb 7.1
 - [ ] **Ради Лесли** (*To Leslie*, 2022) — IMDb 7.1
