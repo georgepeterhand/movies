@@ -26,7 +26,7 @@ https://odysee.com/Union-documentary:9
 
 - [x] **Извините, мы вас не застали** (*Sorry We Missed You*, 2019) — IMDb 7.6
 - [ ] **Кит** (*The Whale*, 2022) — IMDb 7.6
-- [ ] **Проект «Флорида»** (*The Florida Project*, 2017) — IMDb 7.6
+- [x] **Проект «Флорида»** (*The Florida Project*, 2017) — IMDb 7.6
 - [ ] **Анора** (*Anora*, 2024) — IMDb 7.5
 - [x] **Американская фабрика** (*American Factory*, 2019) — IMDb 7.4
 - [ ] **Земля кочевников** (*Nomadland*, 2020) — IMDb 7.3
